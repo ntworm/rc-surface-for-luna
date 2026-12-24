@@ -1,0 +1,84 @@
+RC Surface for LUNA - End User License Agreement
+
+Copyright (c) 2026 Gabriel Worm. All rights reserved.
+
+RC Surface for LUNA (the "Add On") is licensed by Gabriel Worm (the
+"seller"), not sold. By installing or using the Add On you accept this
+agreement. If you do not accept it, do not install or use the Add On.
+
+1. License. Each license key bought on Gumroad lets one person install and
+   use the Add On in LUNA on one computer at a time. The key is activated
+   once, online, inside the Add On, and then works offline on that computer;
+   the Add On checks the purchase again about once a week when it can reach
+   the license server. To move the key to another computer, contact the
+   seller to reset it.
+
+2. Trial. A free trial key lets one person evaluate the Add On on one
+   computer for 30 days from its first activation. Each computer gets one
+   trial. When the trial ends the phone can no longer connect until a
+   license key is activated. The Add On never changes, disables or deletes
+   anything else on your computer or in your LUNA sessions.
+
+3. Restrictions. You may not copy the Add On except to install it under this
+   agreement; share, sell, rent, lend or otherwise redistribute the Add On or
+   its license key; work around the license or trial checks; or reverse
+   engineer, decompile, disassemble or modify the Add On, except where the
+   law expressly allows it despite this restriction.
+
+4. Your content. Your audio, sessions and every file you create or change
+   with the Add On are yours. The Add On sends your phone's controls to LUNA
+   on your computer. Audio, camera images and sensor readings processed on
+   the phone stay on the phone. The Add On never uploads your audio or
+   sessions, never shares them, and never uses them, or anything made from
+   them, to train any artificial intelligence model.
+
+5. Privacy. Two things reach the internet. One is the license check: the
+   license key and the product id are sent to the seller's license server
+   (app-reports.app-reports-worker.workers.dev), which checks the purchase
+   with Gumroad and answers with a signed document. The other is the
+   handshake that lets your phone and the Add On find each other: the seller's
+   server serves the phone page and relays the connection setup messages;
+   no control data, audio or session content passes through it. LUNA asks
+   your permission before the Add On may reach the server. The key, the dates
+   of the activation and of the trial and a random id made for this computer
+   are kept by the Add On in LUNA's preferences on your computer. There is no analytics, tracking or
+   advertising. Gumroad handles the purchase under its own privacy policy. To
+   ask what data about you the seller holds, or to have it deleted, write to
+   the support email below.
+
+6. Ownership. The Add On and every copy of it remain the property of Gabriel
+   Worm.
+
+7. Termination. This license ends automatically if you break it, or if the
+   purchase is refunded or charged back. When it ends you must stop using
+   the Add On and remove it from LUNA.
+
+8. Refunds. You can ask for a refund within 14 days of the purchase.
+   Consumer law gives you more where it applies.
+
+9. No warranty. The Add On is provided "as is", without warranty of any
+   kind, express or implied, including the warranties of merchantability,
+   fitness for a particular purpose and non-infringement. Check your
+   sessions before delivering them.
+
+10. Limitation of liability. To the extent the law allows, Gabriel Worm is
+    not liable for any indirect, incidental or consequential damages, or for
+    lost data, work or profit, arising from the use of the Add On. The total
+    liability is limited to the amount paid for the license.
+
+11. Your rights under the law. Some jurisdictions do not allow the
+    disclaimers in section 9 or the limits in section 10, and you may have
+    warranty rights and remedies under consumer protection and other laws
+    that cannot be waived or limited. This agreement does not limit those
+    rights to any extent the law does not permit.
+
+12. Support. The same support is given to every buyer, wherever the Add On
+    was found: email gabwormtrad@gmail.com.
+
+13. Third-party components. The Add On includes the LUNA Builder SDK of
+    Universal Audio, Inc., under the Apache License 2.0 (see
+    LICENSE-LUNA-SDK.txt and NOTICE), and Google MediaPipe, under the
+    Apache License 2.0, for hand tracking on the phone.
+
+LUNA and Universal Audio are trademarks of Universal Audio, Inc. RC Surface is
+not affiliated with or endorsed by Universal Audio, Inc.
