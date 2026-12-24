@@ -19,7 +19,7 @@ It is a LUNA Add On. There is no other program to install on the computer, and t
 
 ## Install
 
-1. Get it from UA Universe, or download `RC-Surface-LUNA-1.0.1.lunaaddon` from the [latest release](../../releases/latest) and double-click it. LUNA installs it.
+1. Get it from UA Universe, or download `RC-Surface-LUNA-1.0.2.lunaaddon` from the [latest release](../../releases/latest) and double-click it. LUNA installs it.
 2. Open a session, then open **RC Surface** from the Add Ons menu. LUNA asks to allow two servers. Allow both: one serves the phone page and the connection setup, the other checks the license.
 3. Paste your key and press **Activate**.
 4. Scan the QR code with the phone, on the same Wi-Fi as the computer. Hold the phone in landscape.
