@@ -26,7 +26,7 @@ It is a LUNA Add On. There is no other program to install on the computer, and t
 
 ## Requirements
 
-LUNA 3.1.3 or newer and a phone with a current browser. Tested on Windows.
+LUNA 3.1.3 or newer and a phone with a current browser.
 
 ## Privacy
 
